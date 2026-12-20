@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="royal">
+<head>
+<meta charset="utf-8">
+<title>Ameya Parab | Business Analyst and Lead IT Consultant</title>
+<meta name="description" content="Portfolio of Ameya Parab, Business Analyst and Lead IT Consultant with 11.5 years in IT: projects, skills, experience and contact.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#070521">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Manrope:wght@400;500;700&family=Fraunces:wght@600;800&family=Inter:wght@400;500;600&family=DM+Serif+Display&family=DM+Sans:wght@400;500;700&family=Cormorant+Garamond:wght@600;700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="aurora" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+<canvas id="bg" aria-hidden="true"></canvas>
+<header class="dock glass" id="dock">
+  <a class="logo" href="#about" aria-label="ameya parab, home">ap</a>
+  <nav id="nav" aria-label="Main">
+    <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#contact">Contact</a>
+    <div class="themes" role="group" aria-label="Theme">
+      <button data-t="royal" aria-label="Royal Midnight theme" style="--s:linear-gradient(135deg,#1b0f5a,#d8b45f)"></button>
+      <button data-t="executive" aria-label="Quiet Executive theme" style="--s:linear-gradient(135deg,#faf9f6,#1e3a5f)"></button>
+      <button data-t="sage" aria-label="Slate and Sage theme" style="--s:linear-gradient(135deg,#2d3748,#7c9a8b)"></button>
+      <button data-t="ivory" aria-label="Ivory and Ink theme" style="--s:linear-gradient(135deg,#fffff8,#111)"></button>
+    </div>
+  </nav>
+  <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="nav"><span></span><span></span></button>
+</header>
+<main id="main">
+  <section id="about">
+    <div class="hero3d">
+      <p class="name">ameya parab</p>
+      <h1>Business Analyst &amp; Lead IT Consultant</h1>
+    </div>
+    <p class="ai glass" aria-live="off"><i class="pulse"></i><span id="typed"></span><b class="caret"></b></p>
+    <ol class="flow" aria-label="How I work">
+      <li style="--i:0">Requirement</li><li style="--i:1">BRD / FRD</li><li style="--i:2">Wireframe</li><li style="--i:3">Build</li><li style="--i:4">UAT</li><li style="--i:5">Adoption</li>
+    </ol>
+    <div class="cta"><a class="btn pri" href="#projects">View projects</a><a class="btn glass" href="#contact">Get in touch</a></div>
+    <div class="bento">
+      <article class="glass tilt wide" id="summary"></article>
+      <div id="facts" class="facts"></div>
+    </div>
+  </section>
+  <section id="skills"><h2>Skills</h2><div id="skillgrid" class="skillgrid"></div></section>
+  <section id="projects">
+    <h2>Projects <span class="count" id="pcount"></span></h2>
+    <div class="tools glass"><input id="q" type="search" placeholder="Search name, technology or domain" aria-label="Search projects"><select id="dom" aria-label="Filter by domain"><option value="">All domains</option></select></div>
+    <div id="plist" class="plist"></div>
+    <p id="pempty" class="empty" hidden>No project matches that search.</p>
+  </section>
+  <section id="experience"><h2>Experience</h2><ol id="timeline" class="timeline"></ol></section>
+  <section id="contact">
+    <h2>Contact</h2>
+    <p class="lead">Open to conversations about business analysis, digital transformation and AI/ML delivery.</p>
+    <div class="contact" id="contactlinks"></div>
+  </section>
+</main>
+<footer><span id="year"></span> ameya parab</footer>
+<script src="js/data.js"></script>
+<script src="js/app.js"></script>
+<script src="js/fx.js"></script>
+</body>
+</html>
